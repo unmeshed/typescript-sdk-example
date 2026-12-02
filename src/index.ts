@@ -8,8 +8,8 @@ import {
 const unmeshedClient = new UnmeshedClient({
   baseUrl: "http://localhost",
   port: 8080,
-  authToken: "Il5qC0pE2mxpONTdqTrl",
-  clientId: "63e8bb43-812b-4f94-8165-c23f91497e97",
+  authToken: process.env.UNMESHED_AUTH_TOKEN ?? "<your-auth-token>", // env var - do not hardcode
+  clientId: process.env.UNMESHED_CLIENT_ID ?? "<your-client-id>", // env var - do not hardcode
 });
 
 let workerFunction = (input) => {
